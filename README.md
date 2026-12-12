@@ -1,130 +1,243 @@
-# MoodMix
+# MoodMix | Intelligent Lighting-Based Music Recommendation System
 
-**An ambient-light-responsive music recommendation and playback system.**
+`Embedded Systems` `IoT` `Computer Vision` `Digital Signal Processing`
 
-MoodMix connects an ESP32-S3 camera to a Python application that interprets environmental lighting, analyzes audio features, ranks compatible tracks and controls a Sonos speaker. A Streamlit dashboard brings the camera, recommendations, playback controls and frequency spectrum together.
+MoodMix is an embedded IoT system that dynamically responds to ambient lighting through computer vision, digital signal processing, and automated music playback.
 
-## Project demo
+An ESP32-S3 microcontroller equipped with an OV5640 camera captures environmental images and transmits them over Wi-Fi to a Python-based processing system. Using HSV color-space analysis and temporal filtering, the system identifies dominant lighting colors and automatically selects compatible music.
 
-[**Watch the MoodMix demonstration video (Google Drive)**](https://drive.google.com/file/d/1heHTo_LJ7VOmnzprZePfS8YlgmmBTv1K/view?usp=drive_link)
+A weighted recommendation algorithm evaluates tempo, energy, and spectral characteristics to identify compatible tracks, while an interactive Streamlit dashboard provides camera visualization, audio analysis, playback controls, and song recommendations through a Sonos One speaker.
 
-The full demonstration is hosted on Google Drive; use the link above to watch it. The video is hosted externally rather than stored in this GitHub repository.
+**Developers:** Ella Gedeon and Jaidee Schirmer  
+**University:** University of Southern California  
+**Course:** EE 250 — Final Project
 
-## System architecture
+## Project Demonstration
 
-```mermaid
-flowchart TD
-    A[Ambient lighting] --> B[ESP32-S3 + OV5640 camera]
-    B -->|HTTP JPEG capture| C[OpenCV HSV classification]
-    D[Local MP3 library] --> E[Librosa audio analysis]
-    E --> F[Feature catalog]
-    C --> G[Mood-aware recommendation engine]
-    F --> G
-    G --> H[Streamlit dashboard]
-    D --> I[Local HTTP server]
-    H -->|Playback commands| J[Sonos speaker]
-    I -->|Audio stream| J
-    D --> K[STFT spectrum analysis]
-    K --> H
-```
+[Watch the Full MoodMix Demonstration](https://drive.google.com/file/d/1heHTo_LJ7VOmnzprZePfS8YlgmmBTv1K/view?usp=drive_link)
 
-## Technical features
+The demonstration showcases the integration of embedded hardware, environmental color detection, music recommendations, wireless communication, and automated speaker playback.
 
-- Embedded C firmware using ESP-IDF, Wi-Fi and an HTTP JPEG capture endpoint (`/capture`).
-- HSV-based lighting classification with recent-frame voting to stabilize predictions.
-- Audio analysis at 22.05 kHz: approximate BPM, RMS energy, spectral centroid and normalized STFT band power.
-- Track compatibility combines tempo (45%), RMS energy (30%) and spectral similarity (25%). A configurable mood weight blends this score with the detected lighting category.
-- Five-band, time-indexed spectrum visualization derived from the local audio file.
-- Sonos playback over a local HTTP server, with dashboard playback and volume controls.
+## Key Features
 
-| Lighting | Music category |
-| --- | --- |
-| Blue | Chill |
-| Green | Upbeat |
-| Purple | Synthwave |
-| Red | Motivational |
+- ESP32-S3 and OV5640 camera hardware integration
+- Wireless image acquisition over Wi-Fi and HTTP
+- Real-time ambient lighting color detection
+- HSV color-space analysis and temporal filtering
+- Automated lighting-based music selection
+- Digital audio feature extraction using STFT
+- Weighted song similarity and recommendation algorithm
+- Interactive Streamlit dashboard
+- Wireless Sonos One playback and volume control
+- Local HTTP server for audio distribution
 
-## Repository layout
+## System Architecture
 
-| File | Purpose |
-| --- | --- |
-| `main/main.c` | ESP32-S3 camera and network firmware |
-| `dashboard.py` | Streamlit interface and integration |
-| `detect_color.py` | Standalone camera/color detection |
-| `analyze_music.py` | Generate audio feature catalog |
-| `recommend_songs.py` | Audio and mood compatibility scoring |
-| `live_fft.py` | Cached time-indexed spectrum analysis |
-| `serve_music.py` | Serve MP3 files without exposing firmware credentials |
-| `moodmix.py` | Standalone lighting-driven playback |
-| `test_mp3.py`, `test_sonos.py` | Manual hardware integration checks |
-| `analyzed_songs.json` | Precomputed application feature catalog |
-| `docs/` | Original library metadata and development notes |
+MoodMix operates through three interconnected hardware nodes.
 
-## Getting started
+### Node 1 — Embedded Sensor System
 
-### 1. Hardware and firmware
+**ESP32-S3 + OV5640 Camera**
 
-Use an ESP32-S3 camera board with PSRAM and an OV5640 camera matching the GPIO mapping in `main/main.c`, plus a Sonos speaker and a computer on the same trusted local network. The original dependency lock targets ESP-IDF 5.3.0.
+- Captures images of the surrounding lighting environment.
+- Uses embedded C firmware developed with ESP-IDF 5.3.
+- Hosts an HTTP endpoint for wireless image retrieval.
+- Communicates with the processing system over Wi-Fi.
 
-From an ESP-IDF terminal in the repository root:
+### Node 2 — Processing and Control System
 
-```powershell
-Copy-Item main/wifi_config.example.h main/wifi_config.h
-```
+**Laptop + Python**
 
-Edit the copied header with your own Wi-Fi credentials. It is ignored by Git. Confirm the camera pin mapping and PSRAM settings for your board before flashing.
+- Retrieves images from the ESP32-S3.
+- Processes camera images using OpenCV.
+- Determines dominant lighting colors.
+- Extracts and evaluates audio characteristics.
+- Generates compatible song recommendations.
+- Hosts the Streamlit dashboard and local music server.
+- Sends playback commands to the Sonos speaker.
 
-```sh
-idf.py set-target esp32s3
-idf.py build
-idf.py -p YOUR_SERIAL_PORT flash monitor
-```
+### Node 3 — Network Audio Output
 
-Record the camera IP printed by the firmware. The capture endpoint is unauthenticated; keep it on a trusted network and do not expose it to the internet.
+**Sonos One**
 
-### 2. Python environment
+- Receives playback commands through the SoCo Python library.
+- Retrieves MP3 files through the laptop's HTTP server.
+- Provides automated wireless audio playback.
 
-Python 3.11 is a reasonable starting point. In PowerShell:
+## Computer Vision and Color Detection
 
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-$env:MOODMIX_CAMERA_URL = "http://YOUR_CAMERA_IP/capture"
-$env:MOODMIX_LAPTOP_IP = "YOUR_COMPUTER_IP"
-$env:MOODMIX_SONOS_IP = "YOUR_SONOS_IP"
-```
+Camera images are converted from RGB/BGR representations into the HSV (Hue, Saturation, Value) color space for dominant lighting color classification.
 
-The default addresses in the scripts are non-routable documentation placeholders. Replace them through the environment variables above. On macOS/Linux use `source .venv/bin/activate` and `export NAME=value` instead.
+To improve detection reliability, the system:
 
-### 3. Music library
+- Filters dark and low-saturation pixels.
+- Evaluates dominant hue values.
+- Compares consecutive color readings.
+- Confirms lighting changes before triggering music transitions.
 
-Audio files are intentionally not distributed. Add MP3s you have permission to use to the four category folders under `music/`, then regenerate the feature catalog:
+Temporal filtering reduces unintended song changes caused by inconsistent camera readings or temporary lighting fluctuations.
 
-```sh
-python analyze_music.py
-```
+## Digital Signal Processing
 
-The included catalog illustrates the original analysis but requires matching audio files for playback. The older catalog and CSV in `docs/` use a different feature extraction method and are retained as reference only.
+Audio characteristics are extracted from MP3 files using Librosa and NumPy.
 
-### 4. Start the system
+The extracted features include:
 
-In a separate terminal, from the repository root, start the local music-only HTTP server (use only on a trusted network):
+| Feature | Purpose |
+|---|---|
+| BPM | Measures musical tempo |
+| RMS Energy | Represents signal energy |
+| Spectral Centroid | Characterizes spectral brightness |
+| Frequency Distribution | Describes frequency-domain content |
+| STFT | Evaluates time-varying frequency characteristics |
 
-```sh
-python serve_music.py
-```
+Extracted audio features are stored for use during music playback and recommendation generation.
 
-In the configured Python terminal:
+## Music Recommendation Algorithm
 
-```sh
-streamlit run dashboard.py
-```
+The recommendation system combines lighting-based music categorization with weighted audio similarity scoring.
 
-Allow local network access to port 8000 if needed. For component checks, run `python detect_color.py`, `python recommend_songs.py` or `python test_sonos.py`. The Sonos test changes playback and volume; run it only on your own speaker.
+| Similarity Metric | Weight |
+|---|---:|
+| BPM Similarity | 45% |
+| Energy Similarity | 30% |
+| Spectral Similarity | 25% |
 
-## Scope and limitations
+The detected lighting color determines the initial music category. Available tracks are subsequently ranked according to their audio characteristics, and the three highest-ranked recommendations are displayed on the dashboard.
 
-This is a hardware/software prototype, not a production DJ mixer. Tempo estimates can be half- or double-time, RMS depends on mastering, and compatibility scores do not guarantee seamless transitions. The spectrum is computed from the audio file rather than a live microphone. Hardware operation depends on network reachability and the board pinout.
+## Interactive Dashboard
 
-See [development notes](docs/development-notes.md) for project context. No music redistribution rights or open-source license are asserted by this repository.
+The Streamlit dashboard provides a centralized interface for monitoring and controlling the system.
+
+Dashboard functionality includes:
+
+- Camera feed visualization
+- Current lighting color detection
+- Current song information
+- Audio feature visualization
+- Recommended tracks
+- Playback controls
+- Volume adjustment
+- Manual song selection
+
+## Technologies
+
+### Hardware
+
+- ESP32-S3 microcontroller
+- OV5640 camera module
+- Sonos One wireless speaker
+- RGB lighting source
+- Host computer
+
+### Software and Frameworks
+
+| Technology | Application |
+|---|---|
+| C | Embedded firmware |
+| Python | Processing and system integration |
+| ESP-IDF 5.3 | Embedded development |
+| OpenCV | Computer vision |
+| NumPy | Numerical and signal processing |
+| Librosa | Audio feature extraction |
+| Pandas | Audio feature data management |
+| Streamlit | Interactive dashboard |
+| SoCo | Sonos communication |
+| Requests | HTTP communication |
+| SoundFile | Audio processing |
+
+### Communication Protocols
+
+- Wi-Fi
+- HTTP
+- Network-based Sonos playback control
+
+## Installation and Setup
+
+### 1. Prerequisites
+
+- Python 3
+- ESP-IDF 5.3
+- Visual Studio Code
+- ESP32-S3 with OV5640 camera
+- Sonos One speaker
+- Shared local Wi-Fi network
+
+### 2. Install Python Dependencies
+
+Run the following command from the project directory:
+
+`python -m pip install -r requirements.txt`
+
+### 3. Configure and Flash the ESP32-S3
+
+Configure the Wi-Fi credentials and camera GPIO assignments for your hardware.
+
+From an ESP-IDF terminal, run:
+
+- `idf.py set-target esp32s3`
+- `idf.py menuconfig`
+- `idf.py build`
+- `idf.py -p COMX flash monitor`
+
+Replace `COMX` with the appropriate serial port.
+
+### 4. Configure Network Connections
+
+Connect the ESP32-S3, host computer, and Sonos One to the same local network.
+
+Configure the following network parameters according to the repository's configuration files:
+
+- `CAMERA_URL` — ESP32 camera HTTP endpoint
+- `LAPTOP_IP` — Host computer IP address
+- `SONOS_IP` — Sonos One IP address
+
+### 5. Configure the Music Library
+
+Add locally available MP3 files to the music directory and configure the associated audio feature catalog.
+
+Music files are excluded from the public repository to avoid unauthorized redistribution.
+
+### 6. Launch the System
+
+Start the local music HTTP server using the server implementation included in the repository.
+
+In a separate terminal, launch the dashboard:
+
+`python -m streamlit run dashboard.py`
+
+## Engineering Challenges and Solutions
+
+| Challenge | Solution |
+|---|---|
+| Inconsistent network connectivity | Verified local network configuration and device IP addresses |
+| Sonos unable to retrieve local audio files | Implemented HTTP-based music hosting |
+| Unstable lighting classification | Applied HSV filtering and consecutive-reading validation |
+| Unintended music transitions | Implemented temporal filtering |
+| Selecting compatible tracks | Developed weighted audio similarity scoring |
+
+## Current Limitations
+
+- Audio features are preprocessed from MP3 files rather than measured from live speaker output.
+- Lighting-to-music associations are predefined rather than personalized.
+- Color detection performance depends on environmental lighting and camera positioning.
+- All hardware nodes require compatible local network connectivity.
+
+## Future Improvements
+
+- Adaptive and personalized music recommendations
+- Live audio signal acquisition and analysis
+- Improved environmental color calibration
+- Automatic network device discovery
+- Expanded music library support
+- Improved embedded processing capabilities
+
+## Development and Acknowledgments
+
+Developed collaboratively by Ella Gedeon and Jaidee Schirmer at the University of Southern California as an EE 250 final project.
+
+AI-assisted development tools were used to support technical research, implementation, and debugging.
+
+## Project Purpose
+
+MoodMix demonstrates the integration of embedded hardware, wireless communication, computer vision, digital signal processing, and application development into a functional, interconnected IoT system.
