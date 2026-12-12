@@ -1,0 +1,11 @@
+build/
+managed_components/
+__pycache__/
+*.py[cod]
+.vscode/
+.venv/
+.env
+sdkconfig.old
+main/wifi_config.h
+music/**/*.mp3
+*.mp3

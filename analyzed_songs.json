@@ -1,0 +1,562 @@
+[
+  {
+    "filename": "atlasaudio-chill-630764.mp3",
+    "relative_path": "blue_chill/atlasaudio-chill-630764.mp3",
+    "mood": "blue_chill",
+    "bpm": 107.67,
+    "rms_energy": 0.118391,
+    "spectral_centroid": 1292.4,
+    "frequency_bands": {
+      "bass": 0.42287,
+      "mids": 0.57488,
+      "treble": 0.00225
+    },
+    "duration": 165.46
+  },
+  {
+    "filename": "atlasaudio-chill-chill-music-507815.mp3",
+    "relative_path": "blue_chill/atlasaudio-chill-chill-music-507815.mp3",
+    "mood": "blue_chill",
+    "bpm": 99.38,
+    "rms_energy": 0.221252,
+    "spectral_centroid": 1245.54,
+    "frequency_bands": {
+      "bass": 0.89952,
+      "mids": 0.09781,
+      "treble": 0.00267
+    },
+    "duration": 118.54
+  },
+  {
+    "filename": "ornave-chill-lamp-light-553405.mp3",
+    "relative_path": "blue_chill/ornave-chill-lamp-light-553405.mp3",
+    "mood": "blue_chill",
+    "bpm": 172.27,
+    "rms_energy": 0.170306,
+    "spectral_centroid": 1349.17,
+    "frequency_bands": {
+      "bass": 0.70985,
+      "mids": 0.28397,
+      "treble": 0.00619
+    },
+    "duration": 217.99
+  },
+  {
+    "filename": "paulyudin-chill-chill-music-632475.mp3",
+    "relative_path": "blue_chill/paulyudin-chill-chill-music-632475.mp3",
+    "mood": "blue_chill",
+    "bpm": 112.35,
+    "rms_energy": 0.12657,
+    "spectral_centroid": 1754.94,
+    "frequency_bands": {
+      "bass": 0.85492,
+      "mids": 0.13606,
+      "treble": 0.00901
+    },
+    "duration": 148.4
+  },
+  {
+    "filename": "prettyjohn1-chill-chill-music-505125.mp3",
+    "relative_path": "blue_chill/prettyjohn1-chill-chill-music-505125.mp3",
+    "mood": "blue_chill",
+    "bpm": 92.29,
+    "rms_energy": 0.258937,
+    "spectral_centroid": 1732.77,
+    "frequency_bands": {
+      "bass": 0.82314,
+      "mids": 0.16581,
+      "treble": 0.01105
+    },
+    "duration": 88.74
+  },
+  {
+    "filename": "sub_clair-chill-630595.mp3",
+    "relative_path": "blue_chill/sub_clair-chill-630595.mp3",
+    "mood": "blue_chill",
+    "bpm": 92.29,
+    "rms_energy": 0.233079,
+    "spectral_centroid": 1569.77,
+    "frequency_bands": {
+      "bass": 0.65864,
+      "mids": 0.3249,
+      "treble": 0.01646
+    },
+    "duration": 166.01
+  },
+  {
+    "filename": "sub_clair-chill-out-instrumental-622414.mp3",
+    "relative_path": "blue_chill/sub_clair-chill-out-instrumental-622414.mp3",
+    "mood": "blue_chill",
+    "bpm": 184.57,
+    "rms_energy": 0.184838,
+    "spectral_centroid": 1510.94,
+    "frequency_bands": {
+      "bass": 0.72114,
+      "mids": 0.27572,
+      "treble": 0.00313
+    },
+    "duration": 196.03
+  },
+  {
+    "filename": "velariomusic-upbeat-chill-613805.mp3",
+    "relative_path": "blue_chill/velariomusic-upbeat-chill-613805.mp3",
+    "mood": "blue_chill",
+    "bpm": 99.38,
+    "rms_energy": 0.145243,
+    "spectral_centroid": 2068.95,
+    "frequency_bands": {
+      "bass": 0.84143,
+      "mids": 0.1475,
+      "treble": 0.01107
+    },
+    "duration": 94.39
+  },
+  {
+    "filename": "zephiramusic-chill-hop-603159.mp3",
+    "relative_path": "blue_chill/zephiramusic-chill-hop-603159.mp3",
+    "mood": "blue_chill",
+    "bpm": 86.13,
+    "rms_energy": 0.143177,
+    "spectral_centroid": 915.71,
+    "frequency_bands": {
+      "bass": 0.83358,
+      "mids": 0.164,
+      "treble": 0.00242
+    },
+    "duration": 120.67
+  },
+  {
+    "filename": "zephiramusic-chill-lofi-585360.mp3",
+    "relative_path": "blue_chill/zephiramusic-chill-lofi-585360.mp3",
+    "mood": "blue_chill",
+    "bpm": 69.84,
+    "rms_energy": 0.126383,
+    "spectral_centroid": 488.45,
+    "frequency_bands": {
+      "bass": 0.79167,
+      "mids": 0.20817,
+      "treble": 0.00016
+    },
+    "duration": 137.42
+  },
+  {
+    "filename": "alex-morgan-upbeat-591314.mp3",
+    "relative_path": "green_upbeat/alex-morgan-upbeat-591314.mp3",
+    "mood": "green_upbeat",
+    "bpm": 112.35,
+    "rms_energy": 0.214046,
+    "spectral_centroid": 2285.85,
+    "frequency_bands": {
+      "bass": 0.78093,
+      "mids": 0.20434,
+      "treble": 0.01473
+    },
+    "duration": 40.99
+  },
+  {
+    "filename": "atlasaudio-upbeat-swing-625742.mp3",
+    "relative_path": "green_upbeat/atlasaudio-upbeat-swing-625742.mp3",
+    "mood": "green_upbeat",
+    "bpm": 99.38,
+    "rms_energy": 0.098099,
+    "spectral_centroid": 1943.75,
+    "frequency_bands": {
+      "bass": 0.7924,
+      "mids": 0.20024,
+      "treble": 0.00736
+    },
+    "duration": 127.9
+  },
+  {
+    "filename": "gr0za-upbeat-upbeat-music-627570.mp3",
+    "relative_path": "green_upbeat/gr0za-upbeat-upbeat-music-627570.mp3",
+    "mood": "green_upbeat",
+    "bpm": 117.45,
+    "rms_energy": 0.151397,
+    "spectral_centroid": 2394.0,
+    "frequency_bands": {
+      "bass": 0.8981,
+      "mids": 0.08466,
+      "treble": 0.01724
+    },
+    "duration": 129.02
+  },
+  {
+    "filename": "hitslab-upbeat-upbeat-music-300654.mp3",
+    "relative_path": "green_upbeat/hitslab-upbeat-upbeat-music-300654.mp3",
+    "mood": "green_upbeat",
+    "bpm": 123.05,
+    "rms_energy": 0.20321,
+    "spectral_centroid": 2543.86,
+    "frequency_bands": {
+      "bass": 0.79634,
+      "mids": 0.16605,
+      "treble": 0.03761
+    },
+    "duration": 102.32
+  },
+  {
+    "filename": "ikoliks_aj-upbeat-upbeat-music-628248.mp3",
+    "relative_path": "green_upbeat/ikoliks_aj-upbeat-upbeat-music-628248.mp3",
+    "mood": "green_upbeat",
+    "bpm": 99.38,
+    "rms_energy": 0.191084,
+    "spectral_centroid": 3076.06,
+    "frequency_bands": {
+      "bass": 0.69383,
+      "mids": 0.25813,
+      "treble": 0.04803
+    },
+    "duration": 99.03
+  },
+  {
+    "filename": "kiravale-upbeat-593651.mp3",
+    "relative_path": "green_upbeat/kiravale-upbeat-593651.mp3",
+    "mood": "green_upbeat",
+    "bpm": 107.67,
+    "rms_energy": 0.229773,
+    "spectral_centroid": 2955.31,
+    "frequency_bands": {
+      "bass": 0.77531,
+      "mids": 0.19356,
+      "treble": 0.03114
+    },
+    "duration": 54.91
+  },
+  {
+    "filename": "nastelbom-upbeat-upbeat-music-617071.mp3",
+    "relative_path": "green_upbeat/nastelbom-upbeat-upbeat-music-617071.mp3",
+    "mood": "green_upbeat",
+    "bpm": 117.45,
+    "rms_energy": 0.147064,
+    "spectral_centroid": 2152.72,
+    "frequency_bands": {
+      "bass": 0.90193,
+      "mids": 0.09052,
+      "treble": 0.00755
+    },
+    "duration": 116.22
+  },
+  {
+    "filename": "prettyjohn1-upbeat-upbeat-music-540858.mp3",
+    "relative_path": "green_upbeat/prettyjohn1-upbeat-upbeat-music-540858.mp3",
+    "mood": "green_upbeat",
+    "bpm": 198.77,
+    "rms_energy": 0.25909,
+    "spectral_centroid": 2255.8,
+    "frequency_bands": {
+      "bass": 0.71398,
+      "mids": 0.26894,
+      "treble": 0.01708
+    },
+    "duration": 23.54
+  },
+  {
+    "filename": "sub_clair-upbeat-instrumental-588419.mp3",
+    "relative_path": "green_upbeat/sub_clair-upbeat-instrumental-588419.mp3",
+    "mood": "green_upbeat",
+    "bpm": 99.38,
+    "rms_energy": 0.209913,
+    "spectral_centroid": 2566.43,
+    "frequency_bands": {
+      "bass": 0.68313,
+      "mids": 0.27482,
+      "treble": 0.04205
+    },
+    "duration": 108.05
+  },
+  {
+    "filename": "viacheslavstarostin-upbeat-upbeat-music-627648.mp3",
+    "relative_path": "green_upbeat/viacheslavstarostin-upbeat-upbeat-music-627648.mp3",
+    "mood": "green_upbeat",
+    "bpm": 123.05,
+    "rms_energy": 0.269098,
+    "spectral_centroid": 2864.38,
+    "frequency_bands": {
+      "bass": 0.56062,
+      "mids": 0.38453,
+      "treble": 0.05485
+    },
+    "duration": 220.11
+  },
+  {
+    "filename": "alex-morgan-neon-synthwave-drive-537447.mp3",
+    "relative_path": "purple_synthwave/alex-morgan-neon-synthwave-drive-537447.mp3",
+    "mood": "purple_synthwave",
+    "bpm": 112.35,
+    "rms_energy": 0.277032,
+    "spectral_centroid": 2971.14,
+    "frequency_bands": {
+      "bass": 0.85834,
+      "mids": 0.11708,
+      "treble": 0.02458
+    },
+    "duration": 167.52
+  },
+  {
+    "filename": "alex-morgan-synthwave-arcade-retro-nights-573647.mp3",
+    "relative_path": "purple_synthwave/alex-morgan-synthwave-arcade-retro-nights-573647.mp3",
+    "mood": "purple_synthwave",
+    "bpm": 123.05,
+    "rms_energy": 0.287145,
+    "spectral_centroid": 3006.5,
+    "frequency_bands": {
+      "bass": 0.81119,
+      "mids": 0.15903,
+      "treble": 0.02977
+    },
+    "duration": 137.35
+  },
+  {
+    "filename": "alex-morgan-synthwave-music-neon-drive-horizon-578508.mp3",
+    "relative_path": "purple_synthwave/alex-morgan-synthwave-music-neon-drive-horizon-578508.mp3",
+    "mood": "purple_synthwave",
+    "bpm": 99.38,
+    "rms_energy": 0.251985,
+    "spectral_centroid": 2949.35,
+    "frequency_bands": {
+      "bass": 0.75554,
+      "mids": 0.20735,
+      "treble": 0.03711
+    },
+    "duration": 213.24
+  },
+  {
+    "filename": "atlasaudio-80s-synthwave-617535.mp3",
+    "relative_path": "purple_synthwave/atlasaudio-80s-synthwave-617535.mp3",
+    "mood": "purple_synthwave",
+    "bpm": 99.38,
+    "rms_energy": 0.293798,
+    "spectral_centroid": 1488.04,
+    "frequency_bands": {
+      "bass": 0.70761,
+      "mids": 0.27906,
+      "treble": 0.01333
+    },
+    "duration": 174.03
+  },
+  {
+    "filename": "atlasaudio-synthwave-625677.mp3",
+    "relative_path": "purple_synthwave/atlasaudio-synthwave-625677.mp3",
+    "mood": "purple_synthwave",
+    "bpm": 95.7,
+    "rms_energy": 0.221818,
+    "spectral_centroid": 2300.42,
+    "frequency_bands": {
+      "bass": 0.78426,
+      "mids": 0.18065,
+      "treble": 0.03509
+    },
+    "duration": 127.4
+  },
+  {
+    "filename": "jonasblakewood-synthwave-618628.mp3",
+    "relative_path": "purple_synthwave/jonasblakewood-synthwave-618628.mp3",
+    "mood": "purple_synthwave",
+    "bpm": 107.67,
+    "rms_energy": 0.222803,
+    "spectral_centroid": 2320.95,
+    "frequency_bands": {
+      "bass": 0.52967,
+      "mids": 0.43882,
+      "treble": 0.03151
+    },
+    "duration": 157.81
+  },
+  {
+    "filename": "jonasblakewood-synthwave-summer-618630.mp3",
+    "relative_path": "purple_synthwave/jonasblakewood-synthwave-summer-618630.mp3",
+    "mood": "purple_synthwave",
+    "bpm": 107.67,
+    "rms_energy": 0.178873,
+    "spectral_centroid": 2328.04,
+    "frequency_bands": {
+      "bass": 0.69167,
+      "mids": 0.27034,
+      "treble": 0.03798
+    },
+    "duration": 31.76
+  },
+  {
+    "filename": "prettyjohn1-synthwave-526520.mp3",
+    "relative_path": "purple_synthwave/prettyjohn1-synthwave-526520.mp3",
+    "mood": "purple_synthwave",
+    "bpm": 95.7,
+    "rms_energy": 0.208544,
+    "spectral_centroid": 2162.37,
+    "frequency_bands": {
+      "bass": 0.76366,
+      "mids": 0.21078,
+      "treble": 0.02556
+    },
+    "duration": 116.01
+  },
+  {
+    "filename": "the_mountain-synthwave-593074.mp3",
+    "relative_path": "purple_synthwave/the_mountain-synthwave-593074.mp3",
+    "mood": "purple_synthwave",
+    "bpm": 89.1,
+    "rms_energy": 0.118144,
+    "spectral_centroid": 1851.8,
+    "frequency_bands": {
+      "bass": 0.86136,
+      "mids": 0.12895,
+      "treble": 0.00969
+    },
+    "duration": 197.51
+  },
+  {
+    "filename": "zephiramusic-lofi-synthwave-588188.mp3",
+    "relative_path": "purple_synthwave/zephiramusic-lofi-synthwave-588188.mp3",
+    "mood": "purple_synthwave",
+    "bpm": 92.29,
+    "rms_energy": 0.171871,
+    "spectral_centroid": 2599.29,
+    "frequency_bands": {
+      "bass": 0.79346,
+      "mids": 0.17439,
+      "treble": 0.03215
+    },
+    "duration": 146.06
+  },
+  {
+    "filename": "alexgrohl-motivation-epic-rock-111444.mp3",
+    "relative_path": "red_motivational/alexgrohl-motivation-epic-rock-111444.mp3",
+    "mood": "red_motivational",
+    "bpm": 64.6,
+    "rms_energy": 0.270636,
+    "spectral_centroid": 2521.09,
+    "frequency_bands": {
+      "bass": 0.6662,
+      "mids": 0.29372,
+      "treble": 0.04008
+    },
+    "duration": 119.12
+  },
+  {
+    "filename": "alexgrohl-motivation-sport-rock-trailer-478796.mp3",
+    "relative_path": "red_motivational/alexgrohl-motivation-sport-rock-trailer-478796.mp3",
+    "mood": "red_motivational",
+    "bpm": 95.7,
+    "rms_energy": 0.263305,
+    "spectral_centroid": 2588.21,
+    "frequency_bands": {
+      "bass": 0.47902,
+      "mids": 0.48384,
+      "treble": 0.03714
+    },
+    "duration": 128.26
+  },
+  {
+    "filename": "leberch-motivation-610726.mp3",
+    "relative_path": "red_motivational/leberch-motivation-610726.mp3",
+    "mood": "red_motivational",
+    "bpm": 143.55,
+    "rms_energy": 0.084857,
+    "spectral_centroid": 426.79,
+    "frequency_bands": {
+      "bass": 0.59231,
+      "mids": 0.40768,
+      "treble": 1e-05
+    },
+    "duration": 130.04
+  },
+  {
+    "filename": "leberch-motivation-motivation-music-580531.mp3",
+    "relative_path": "red_motivational/leberch-motivation-motivation-music-580531.mp3",
+    "mood": "red_motivational",
+    "bpm": 103.36,
+    "rms_energy": 0.125059,
+    "spectral_centroid": 647.64,
+    "frequency_bands": {
+      "bass": 0.64535,
+      "mids": 0.35453,
+      "treble": 0.00012
+    },
+    "duration": 166.03
+  },
+  {
+    "filename": "nastelbom-motivation-motivation-cinematic-617063.mp3",
+    "relative_path": "red_motivational/nastelbom-motivation-motivation-cinematic-617063.mp3",
+    "mood": "red_motivational",
+    "bpm": 129.2,
+    "rms_energy": 0.076868,
+    "spectral_centroid": 1471.59,
+    "frequency_bands": {
+      "bass": 0.71819,
+      "mids": 0.27527,
+      "treble": 0.00654
+    },
+    "duration": 75.73
+  },
+  {
+    "filename": "nastelbom-motivation-motivation-music-617080.mp3",
+    "relative_path": "red_motivational/nastelbom-motivation-motivation-music-617080.mp3",
+    "mood": "red_motivational",
+    "bpm": 103.36,
+    "rms_energy": 0.229571,
+    "spectral_centroid": 1269.03,
+    "frequency_bands": {
+      "bass": 0.8198,
+      "mids": 0.17804,
+      "treble": 0.00216
+    },
+    "duration": 145.42
+  },
+  {
+    "filename": "nastelbom-motivation-motivation-music-623757.mp3",
+    "relative_path": "red_motivational/nastelbom-motivation-motivation-music-623757.mp3",
+    "mood": "red_motivational",
+    "bpm": 117.45,
+    "rms_energy": 0.197796,
+    "spectral_centroid": 1229.4,
+    "frequency_bands": {
+      "bass": 0.86501,
+      "mids": 0.13291,
+      "treble": 0.00208
+    },
+    "duration": 156.97
+  },
+  {
+    "filename": "nastelbom-motivation-motivation-vibe-617065.mp3",
+    "relative_path": "red_motivational/nastelbom-motivation-motivation-vibe-617065.mp3",
+    "mood": "red_motivational",
+    "bpm": 136.0,
+    "rms_energy": 0.174934,
+    "spectral_centroid": 1563.53,
+    "frequency_bands": {
+      "bass": 0.80472,
+      "mids": 0.19033,
+      "treble": 0.00495
+    },
+    "duration": 95.58
+  },
+  {
+    "filename": "paulyudin-motivation-motivation-music-573993.mp3",
+    "relative_path": "red_motivational/paulyudin-motivation-motivation-music-573993.mp3",
+    "mood": "red_motivational",
+    "bpm": 117.45,
+    "rms_energy": 0.13298,
+    "spectral_centroid": 1781.79,
+    "frequency_bands": {
+      "bass": 0.55617,
+      "mids": 0.43581,
+      "treble": 0.00802
+    },
+    "duration": 75.55
+  },
+  {
+    "filename": "vaitsez-powerful-powerful-music-607386.mp3",
+    "relative_path": "red_motivational/vaitsez-powerful-powerful-music-607386.mp3",
+    "mood": "red_motivational",
+    "bpm": 83.35,
+    "rms_energy": 0.285456,
+    "spectral_centroid": 2241.88,
+    "frequency_bands": {
+      "bass": 0.92674,
+      "mids": 0.05394,
+      "treble": 0.01932
+    },
+    "duration": 134.61
+  }
+]
