@@ -4,6 +4,12 @@
 
 MoodMix connects an ESP32-S3 camera to a Python application that interprets environmental lighting, analyzes audio features, ranks compatible tracks and controls a Sonos speaker. A Streamlit dashboard brings the camera, recommendations, playback controls and frequency spectrum together.
 
+## Project demo
+
+[**Watch the MoodMix demonstration video (Google Drive)**](https://drive.google.com/file/d/1heHTo_LJ7VOmnzprZePfS8YlgmmBTv1K/view?usp=drive_link)
+
+The full demonstration is hosted on Google Drive; use the link above to watch it. The video is hosted externally rather than stored in this GitHub repository.
+
 ## System architecture
 
 ```mermaid
